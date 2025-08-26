@@ -1,0 +1,24 @@
+git --version
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+git config --list
+cd 
+cd C:\Users\Chandu\Desktop
+git clone https://github.com/Supriyakurmana/neelima.git
+cd neelima
+copy "C:\Users\Chandu\Desktop\SQL.sql" "C:\Users\Chandu\Desktop\neelima\"
+git status
+git add SQL.sql
+git commit -m "Added my first PL/SQL script"
+git push -u origin main
+git --versiongit push -u origin maingit push -u origin main
+git --version
+git push -u origin main
+git status
+git add SQL.sql
+git add .
+git commit -m "Updated PL/SQL script with new logic"
+git push
+history
+doskey /history
+doskey /history >commands.txt
